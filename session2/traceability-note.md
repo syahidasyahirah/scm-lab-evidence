@@ -1,22 +1,15 @@
-\# Traceability note
-
-
+# Traceability note
 
 | Field | Value |
-
 |---|---|
-
-| Change request / Issue | #1 https://github.com/syahidasyahirah/scm-lab-evidence/issues/1 |
-
+| Change request / Issue | Issue #1 - Add traceability note template for Session 2 |
 | Branch | issue-1-traceability-template |
-
-| Pull request | #2 https://github.com/syahidasyahirah/scm-lab-evidence/pull/2 |
-
-| Reviewer / review evidence | syahidasyahirah, self-review (Comment), 30 November 2026, https://github.com/syahidasyahirah/scm-lab-evidence/pull/2 |
-
-| Merge result | Successfully merged into main, merge commit 73f0944, 30 November 2026 |
-
+| Pull request | PR #2 |
+| Reviewer / review evidence | syahidasyahirah (Self-review using Comment) |
+| Merge result | Successfully merged into main (73f0944) |
 | Affected files | session2/traceability-note.md |
+| Verification | I checked the file and made sure all the required fields were included. Issue #1 was automatically closed after I merged PR #2. |
 
-| Verification | Checked the Files changed tab against the acceptance criteria in Issue #1. All required fields were included, no unrelated files were modified, and Issue #1 was automatically closed after merging PR #2. |
 
+Issue URL: https://github.com/syahidasyahirah/scm-lab-evidence/issues/1
+PR URL: https://github.com/syahidasyahirah/scm-lab-evidence/pull/2
